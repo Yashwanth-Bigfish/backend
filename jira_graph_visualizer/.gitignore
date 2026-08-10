@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+uploads/
+graphs/
+*.pdf
+.env
+.venv/
+venv/
+graph.html
+graph.json
+graph.graphml
